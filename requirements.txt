@@ -3,5 +3,10 @@ seaborn
 matplotlib
 scikit-learn
 numpy
+joblib
+fastapi
+uvicorn[standard]
+httpx
 
-#to run: pip install -r requirements.txt
+# Legacy script: python Project.py
+# API: pip install -r requirements.txt && python -m ml.train && uvicorn app.main:app --reload

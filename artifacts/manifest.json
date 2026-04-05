@@ -1,0 +1,17 @@
+{
+  "decision_tree": {
+    "artifact": "artifacts\\decision_tree.pkl"
+  },
+  "random_forest": {
+    "artifact": "artifacts\\random_forest.pkl"
+  },
+  "perceptron": {
+    "artifact": "artifacts\\perceptron.pkl"
+  },
+  "logistic_regression": {
+    "artifact": "artifacts\\logistic_regression.pkl"
+  },
+  "mlp": {
+    "artifact": "artifacts\\mlp.pkl"
+  }
+}
